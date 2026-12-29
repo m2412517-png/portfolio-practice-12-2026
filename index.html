@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Иван Соломенников — портфолио</title>
+    <meta name="description" content="Учебные веб-проекты Ивана Соломенникова, студента НИТУ МИСИС. Галерея работ, практикум по вёрстке и JavaScript.">
+    <meta name="keywords" content="Иван Соломенников — портфолио, Учебные веб-проекты Ивана Соломенникова, студента НИТУ МИСИС. Галерея работ, практикум по вёрстке и JavaScript.">
+    <meta property="og:title" content="Иван Соломенников — портфолио">
+    <meta property="og:type" content="website">
+    <meta property="og:description" content="Учебные веб-проекты Ивана Соломенникова, студента НИТУ МИСИС. Галерея работ, практикум по вёрстке и JavaScript.">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="wrap" id="top">
+        <a class="brand" href="#top"><img src="icon.svg" width="38" height="38" alt="">Иван С.</a>
+        <nav aria-label="На странице">
+            <a href="#projects">Проекты</a>
+            <a href="#course">Практикум</a>
+            <a href="#about">Обо мне</a>
+        </nav>
+        <button id="theme" aria-label="Включить тёмную тему">☾</button>
+    </header>
+    <main>
+        <section class="hero wrap">
+            <div>
+                <p class="eyebrow">Веб-разработка · Москва</p>
+                <h1>Иван<br>Соломенников</h1>
+                <p class="lead">Учусь в НИТУ «МИСИС». Верстаю страницы, делаю интерактивные галереи и разбираюсь в JavaScript.</p>
+                <a class="primary" href="#projects">Смотреть проекты</a>
+            </div>
+            <div class="art">
+                <img class="machine" src="assets/images/computer.svg" alt="" width="540" height="420">
+                <img class="avatar" src="assets/images/avatar.webp" width="260" height="190" alt="Мой аватар — котёнок на экране компьютера">
+            </div>
+        </section>
+        <section class="band" id="projects">
+            <div class="wrap">
+                <div class="bar">
+                    <h2>Мои проекты</h2>
+                    <button id="open" class="primary">+ Добавить работу</button>
+                </div>
+                <div class="filters">
+                    <button class="active" aria-pressed="true">Все</button>
+                    <button aria-pressed="false">JavaScript</button>
+                    <button aria-pressed="false">Vite</button>
+                    <button aria-pressed="false">HTML и CSS</button>
+                </div>
+                <p id="status" role="status"></p>
+                <div id="gallery">
+                <article class="project" data-category="Vite">
+                    <button class="cover" aria-label="Открыть проект «Мир цветов»">
+                        <img src="assets/images/project11.webp" loading="lazy" alt="Страница проекта «Мир цветов»">
+                    </button>
+                    <div class="info">
+                        <span>Vite</span>
+                        <h3>Мир цветов</h3>
+                        <p>Подбор букета по бюджету и расчёт стоимости.</p>
+                        <button class="remove">Удалить</button>
+                    </div>
+                </article>
+                <article class="project" data-category="JavaScript">
+                    <button class="cover" aria-label="Открыть проект «Гербарий»">
+                        <img src="assets/images/project10.webp" loading="lazy" alt="Страница проекта «Гербарий»">
+                    </button>
+                    <div class="info">
+                        <span>JavaScript</span>
+                        <h3>Гербарий</h3>
+                        <p>Коллекция фотографий с фильтрами и избранным.</p>
+                        <button class="remove">Удалить</button>
+                    </div>
+                </article>
+                <article class="project" data-category="JavaScript">
+                    <button class="cover" aria-label="Открыть проект «Мой профиль»">
+                        <img src="assets/images/project9.webp" loading="lazy" alt="Страница проекта «Мой профиль»">
+                    </button>
+                    <div class="info">
+                        <span>JavaScript</span>
+                        <h3>Мой профиль</h3>
+                        <p>Смена аватара, имени и темы в карточке студента.</p>
+                        <button class="remove">Удалить</button>
+                    </div>
+                </article>
+                </div>
+                <p id="empty" hidden>В этой категории пока нет работ.</p>
+            </div>
+        </section>
+        <section class="wrap block" id="course">
+            <div class="bar">
+                <h2>Практикум</h2>
+                <label>Технология
+                    <select id="filter">
+                        <option>Все</option><option>HTML</option><option>CSS</option><option>JavaScript</option>
+                    </select>
+                </label>
+            </div>
+            <div class="scroll" tabindex="0" role="region" aria-label="Практические работы">
+                <table>
+                    <thead>
+                        <tr><th rowspan="2" scope="col">№</th><th rowspan="2" scope="col">Работа</th><th colspan="3" scope="colgroup">Содержание практики</th></tr>
+                        <tr><th scope="col">Технология</th><th scope="col">Тема</th><th scope="col">Навык</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">1</th><td>Первая страница</td><td>HTML</td><td>Списки</td><td>Заголовки и текст</td></tr>
+                        <tr><th scope="row">2</th><td>Магазин цветов</td><td>HTML</td><td>Лендинг</td><td>Якорные ссылки</td></tr>
+                        <tr><th scope="row">3</th><td>Заказ пиццы</td><td>HTML</td><td>Форма</td><td>Ограничения ввода</td></tr>
+                        <tr><th scope="row">4</th><td>Чек кофейни</td><td>HTML</td><td>Таблица</td><td>Объединение ячеек</td></tr>
+                        <tr><th scope="row">5</th><td>Адаптивная страница</td><td>CSS</td><td>Flexbox</td><td>Медиазапросы</td></tr>
+                        <tr><th scope="row">6</th><td>Мир цветов</td><td>CSS</td><td>Bootstrap</td><td>Сетка каталога</td></tr>
+                        <tr><th scope="row">7</th><td>Карточка телефона</td><td>CSS</td><td>Figma</td><td>Размеры и отступы</td></tr>
+                        <tr><th scope="row">8</th><td>Карточка товара</td><td>CSS</td><td>Tilda</td><td>Состояние кнопки</td></tr>
+                        <tr><th scope="row">9</th><td>Мой профиль</td><td>JavaScript</td><td>DOM</td><td>События и классы</td></tr>
+                        <tr><th scope="row">10</th><td>Гербарий</td><td>JavaScript</td><td>Галерея</td><td>Создание карточек</td></tr>
+                        <tr><th scope="row">11</th><td>Подбор букета</td><td>JavaScript</td><td>Vite</td><td>Сборка и проверка</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <section id="about" class="wrap block">
+            <h2>Обо мне</h2>
+            <div>
+                <h3>Соломенников Иван Иванович</h3>
+                <ul>
+                    <li>НИТУ «МИСИС», Москва</li>
+                    <li>Группа БПИ-24-РП-1, № 25 в списке</li>
+                    <li>Любимый предмет — математика</li>
+                    <li>Увлечения — музыка, компьютерные игры и спорт</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+    <footer class="wrap">Иван Соломенников · 2026 <a href="#top">Наверх</a></footer>
+    <dialog id="editor" aria-labelledby="formTitle">
+        <div class="bar">
+            <h2 id="formTitle">Новая работа</h2>
+            <button class="close" aria-label="Закрыть форму">×</button>
+        </div>
+        <form id="projectForm" novalidate>
+            <label for="title">Название</label>
+            <input type="text" id="title" placeholder="Например, калькулятор" required maxlength="45">
+            <label for="email">Почта автора</label>
+            <input type="email" id="email" placeholder="name@example.com" required>
+            <small>Адрес нужен только для проверки формата. Он не сохраняется.</small>
+            <div class="pair">
+                <div>
+                    <label for="year">Год работы</label>
+                    <input type="number" id="year" min="2020" max="2026" placeholder="2026" value="2026" required>
+                </div>
+                <div>
+                    <label for="category">Технология</label>
+                    <select id="category"><option>HTML и CSS</option><option>JavaScript</option><option>Vite</option></select>
+                </div>
+            </div>
+            <label for="description">Описание</label>
+            <textarea id="description" rows="2" placeholder="Что делает проект?" required maxlength="250"></textarea>
+            <fieldset>
+                <legend>Тип работы</legend>
+                <label><input type="radio" name="kind" value="Учебная" checked> Учебная</label>
+                <label><input type="radio" name="kind" value="Личная"> Личная</label>
+            </fieldset>
+            <label><input type="checkbox" id="confirm" required> Подтверждаю авторство</label>
+            <p id="error" role="alert"></p>
+            <button type="submit" class="primary" disabled>Добавить в галерею</button>
+            <small>Изменения видны только в этой вкладке до обновления страницы.</small>
+        </form>
+    </dialog>
+    <dialog id="details" aria-labelledby="detailTitle">
+        <div class="bar"><h2 id="detailTitle">Проект</h2><button class="close" aria-label="Закрыть проект">×</button></div>
+        <img id="large" src="assets/images/project11.webp" alt="Пример работы">
+        <p id="text"></p>
+    </dialog>
+</body>
+</html>
