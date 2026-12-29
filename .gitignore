@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vscode/
+*.log
+*.docx
+*.DOCX
+*.pdf
+.env*
+Thumbs.db
