@@ -36,3 +36,11 @@ npm run preview
 
 ## Проверки
 Локальная сборка проверена в Chrome, Edge, Firefox и WebKit при ширине 320, 390, 768, 1024 и 1440 px. Nu Html Checker не нашёл ошибок. Lighthouse на локальном сервере показал 100 баллов по производительности. На другом устройстве и хостинге оценка может измениться.
+
+## Публикация
+
+- [Открыть сайт на GitHub Pages](https://m2412517-png.github.io/portfolio-practice-12-2026/)
+- [Исходный код](https://github.com/m2412517-png/portfolio-practice-12-2026)
+- [Резервная версия в Sites](https://ivan-solomennikov-web12.beamingchinchilla65.chatgpt.site)
+
+В ветке main находятся исходники. В ветке gh-pages размещено содержимое dist с файлом .nojekyll. Обновление исходников само по себе не меняет опубликованную сборку.
